@@ -1,16 +1,14 @@
-## Hi there 👋
+# Renato Cosme
 
-<!--
-**rshine-amateur/rshine-amateur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho 19 anos de idade,  possuo conhecimento em algumas áreas da tecnologia e de software.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+- Excel
+- Phothoshop
+- Word
+
+### Contato
+
+- [Linkedin](https://www.linkedin.com/in/renato-cosme-a6411b272/)
